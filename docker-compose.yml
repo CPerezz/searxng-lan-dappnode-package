@@ -23,7 +23,7 @@ services:
     build:
       context: searxng
       args:
-        SEARXNG_VERSION: 2026.10.11-ad46ebd7d
+        SEARXNG_VERSION: 2026.12.6-410179429
     restart: unless-stopped
     security_opt:
       - no-new-privileges:true
