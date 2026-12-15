@@ -4,7 +4,7 @@
   "upstream": [
     {
       "repo": "searxng/searxng",
-      "version": "2026.10.11-ad46ebd7d",
+      "version": "2026.12.12-24d2ed53d",
       "arg": "SEARXNG_VERSION"
     }
   ],
